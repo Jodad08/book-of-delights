@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Book of Delights</title>
+<meta name="claude:search" content="A one-page student essay collection called My Book of Delights, written in the style of Ross Gay. It reads like a Medium blog post, with a narrow column, a byline and big bold headings. Photo cards float and lean toward the mouse, in a hero collage at the top and beside each essayette.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root,:root[data-theme]{color-scheme:light;--bg:#fff;--ink:#111;--mute:#6b6b6b;--line:#ececec;--chip:#f2f2f2;--chip2:#e6e6e6;--sh:rgba(0,0,0,.28)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:#fff;color:var(--ink);font:19px/1.7 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,.hero h1{font-family:"Inter Tight",Inter,system-ui,sans-serif;letter-spacing:-.03em}
+a{color:inherit}
+img{max-width:100%;display:block}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{position:relative;height:min(94vh,880px);min-height:560px;overflow:hidden;display:grid;place-items:center;padding:24px 16px;border-bottom:1px solid var(--line)}
+.ht{position:relative;z-index:5;text-align:center;max-width:620px;pointer-events:none}
+.hero h1{font-size:clamp(44px,8vw,96px);line-height:.95;font-weight:800;margin:0 0 14px}
+.ht p{margin:0;color:var(--mute);font-size:18px}
+.fl{position:absolute;z-index:3;left:var(--x);top:var(--y);width:var(--w);text-decoration:none;will-change:transform}
+.fl .b{display:block;animation:bob var(--d) ease-in-out infinite alternate;animation-delay:var(--dl)}
+.fl img{width:100%;aspect-ratio:4/5;object-fit:cover;transform:rotate(var(--r));box-shadow:0 30px 50px -22px var(--sh);transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+.fl span.c{display:block;margin-top:10px;font:600 13px/1.3 Inter,sans-serif;color:var(--mute);text-align:center;opacity:0;transition:opacity .3s}
+.fl:hover,.fl:focus-visible{z-index:6}
+.fl:hover img,.fl:focus-visible img{transform:rotate(0) scale(1.07)}
+.fl:hover span.c,.fl:focus-visible span.c{opacity:1}
+.fl:focus-visible{outline:none}.fl:focus-visible img{outline:3px solid var(--ink);outline-offset:4px}
+@keyframes bob{from{transform:translateY(-9px)}to{transform:translateY(9px)}}
+.scroll{position:absolute;bottom:22px;left:50%;transform:translateX(-50%);font-size:14px;color:var(--mute);text-decoration:none;z-index:5}
+@media(max-width:700px){.hero{height:auto;min-height:0;display:block;padding:48px 16px 40px}.ht{margin:0 auto 28px}.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;max-width:420px;margin:0 auto}.fl{position:relative;left:auto;top:auto;width:auto}.fl span.c{opacity:1}.scroll{display:none}}
+</style>
+<header class="hero" id="top">
+  <div class="cards">
+    <a class="fl" href="#red-bull" data-k="1" style="--x:6%;--y:9%;--w:clamp(150px,15vw,210px);--r:-7deg;--d:4.3s;--dl:-1s"><span class="b"><img src="img/redbull.jpg" alt="Three Red Bull Zero cans on a wooden table"><span class="c">Red Bull Gives Me Wings, Kinda</span></span></a>
+    <a class="fl" href="#cliffs" data-k="1.5" style="--x:77%;--y:7%;--w:clamp(140px,14vw,200px);--r:6deg;--d:5.1s;--dl:-2.6s"><span class="b"><img src="img/stars.jpg" alt="Stars over the beach at night"><span class="c">The Cliffs Are Falling Apart</span></span></a>
+    <a class="fl" href="#because" data-k="1.25" style="--x:10%;--y:58%;--w:clamp(150px,15vw,215px);--r:5deg;--d:4.7s;--dl:-.4s"><span class="b"><img src="img/brownies.jpg" alt="A pan of fresh brownies on the stove"><span class="c">Just Because We Could</span></span></a>
+    <a class="fl" href="#windows" data-k=".8" style="--x:74%;--y:56%;--w:clamp(140px,14vw,200px);--r:-5deg;--d:5.4s;--dl:-3.2s"><span class="b"><img src="img/tower.jpg" alt="A lit-up skyscraper downtown at night"><span class="c">Every Window Is Somebody's World</span></span></a>
+  </div>
+  <div class="ht">
+    <h1>My Book of Delights</h1>
+    <p>Five essayettes by Josiah Jardine, after Ross Gay</p>
+  </div>
+  <a class="scroll" href="#read">Scroll to read ↓</a>
+</header>
+
+<style>
+.post{max-width:728px;margin:0 auto;padding:56px 24px 96px}
+.post h1{font-size:clamp(34px,5vw,44px);line-height:1.1;font-weight:700;margin:0 0 10px}
+.sub{font-size:21px;line-height:1.45;color:var(--mute);margin:0 0 28px}
+.by{display:flex;align-items:center;gap:12px;padding-bottom:22px;margin-bottom:36px;border-bottom:1px solid var(--line);font-size:15px;line-height:1.4}
+.by img{width:44px;height:44px;object-fit:cover}
+.by b{font-weight:600}.by small{display:block;color:var(--mute);font-size:14px}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 44px;padding:0;list-style:none}
+.toc a{display:inline-block;font-size:14px;line-height:1;padding:10px 14px;border-radius:999px;background:var(--chip);text-decoration:none;color:var(--ink)}
+.toc a:hover{background:var(--chip2)}
+.post h2{font-size:clamp(26px,3.6vw,32px);line-height:1.15;font-weight:700;margin:72px 0 18px}
+.post p{margin:0 0 26px}
+.date{color:var(--mute);font-size:15px;font-style:italic}
+.sep{text-align:center;color:var(--mute);letter-spacing:.8em;margin:56px 0 0;font-size:22px}
+.tilt{margin:36px auto 40px;width:min(100%,440px);perspective:900px}
+.tilt .in{display:block;will-change:transform;transform:rotate(var(--r,0deg))}
+.tilt img{width:100%;aspect-ratio:4/5;object-fit:cover;box-shadow:0 34px 60px -26px var(--sh)}
+.tilt figcaption{text-align:center;font-size:14px;color:var(--mute);margin-top:14px}
+.about{display:grid;grid-template-columns:120px minmax(0,1fr);gap:24px;align-items:start}
+.about img{width:120px;height:120px;object-fit:cover}
+@media(max-width:560px){body{font-size:18px}.about{grid-template-columns:1fr}.about img{width:96px;height:96px}}
+.foot{text-align:center;color:var(--mute);font-size:14px;border-top:1px solid var(--line);padding:28px 16px}
+</style>
+<main class="post" id="read">
+  <h1>My Book of Delights</h1>
+  <p class="sub">What I found when I slowed down long enough to notice the good stuff, one essayette at a time.</p>
+  <div class="by"><img src="img/me.jpg" alt="Josiah Jardine"><div><b>Josiah Jardine</b><small>English, fall 2026 · 10 min read</small></div></div>
+  <ul class="toc">
+    <li><a href="#preface">Preface</a></li>
+    <li><a href="#red-bull">Red Bull</a></li>
+    <li><a href="#cliffs">The Cliffs</a></li>
+    <li><a href="#nod">One Nod</a></li>
+    <li><a href="#because">Just Because</a></li>
+    <li><a href="#windows">Every Window</a></li>
+    <li><a href="#about">About</a></li>
+  </ul>
+
+<h2 id="preface">Preface</h2>
+<p>This fall, my English teacher asked us to pay attention to the things that delight us and write about them. I'll be honest, the first time I heard that, I thought it sounded a little corny. I'm in my first semester of college, I have classes and work and a car that always needs something, and "notice the little things" sounded like something printed on a coffee mug.</p>
+<p>The assignment came with a few rules, kind of like the ones Ross Gay gave himself. Sit down for at least fifteen minutes a day. Write at least two hundred words. Date every entry. (Confession, I did not write every single day. Some days I just forgot.)</p>
+<p>What I discovered is that delight was around me the whole time. I just had to slow down long enough to notice it. After the first week, I started catching delights while they were still happening. A Red Bull between classes. Stars over the beach. A stranger nodding at me across a jiu jitsu mat. My grandma's brownies. I'd notice something and think, okay, that one's going in the journal. Ross Gay calls this a "delight muscle," and I get it now. The more I used it, the more there was to notice.</p>
+<p>Every essayette in this book comes back to that idea. Some of my delights are things I can hold, like a cold can of Red Bull or a warm brownie. Others are things I can only feel, like belonging on a jiu jitsu mat after one nod from a stranger, or picturing a whole city of people living their lives behind lit-up windows. But each one only happened because I slowed down. I sipped instead of chugged. I walked with nowhere to go. I sat on a couch for a whole day just because I could. I drove a little slower in the rain. None of these are big events, and nobody would put them on a resume. But they're the parts of this semester I actually want to remember.</p>
+<p>The five essayettes in this book come from that journal. I picked the ones that made me smile the most when I reread them. I hope a couple of them make you smile too, or at least make you look up from your phone for a second.</p>
+
+<h2 id="red-bull">1. Red Bull Gives Me Wings, Kinda</h2>
+<p>Today's delight is a Red Bull. I crack one open as I'm walking out of one class and heading to the next, and that little hiss when the tab pops is like a starting gun for the rest of my day. The can is cold and a little sweaty in my hand. The first sip is sweet, almost like liquid candy, with a fizz that scratches the back of my throat in a way I've somehow learned to love. (I know, I know. I've seen how much sugar is on the label. Let me have this one.)</p>
+<figure class="tilt" style="--r:-2deg"><span class="in"><img src="img/redbull.jpg" alt="Three Red Bull Zero cans on a wooden table" loading="lazy"></span><figcaption>The daily lineup</figcaption></figure>
+<p>Let me back up, because you have to know what a day without one looks like. It's a two o'clock class, and my eyelids feel like they have little weights hanging off them. The professor is talking, but her voice turns into background noise, like a fan running in another room. I read the same line on the slide three times and still couldn't tell you what it said. I check my phone, put it down, and check it again thirty seconds later for no reason. Then I walk back to my room, lie down "for five minutes," and wake up an hour later with the assignment still sitting there, staring at me like a dog that hasn't been fed.</p>
+<p>On a Red Bull day, for the first few minutes, nothing happens. Then somewhere in the middle of my next class it kicks in. My eyes stop feeling like they're full of sand, a warm buzz spreads through my chest, and my leg starts bouncing under the desk like it has somewhere to be. It feels like someone finally found the remote and turned the volume down on everything that doesn't matter. Normally my brain is a browser with forty tabs open. My phone, what I'm eating later, a text I forgot to answer, the assignment I've been dodging for a week. With a Red Bull in me, the tabs start closing one by one, and I can actually listen to what the teacher is saying and follow it all the way to the end of the thought.</p>
+<p>The best part comes after class, when I sit down to work. I start knocking out the stuff I've been putting off, the stuff that's been sitting on my to-do list like a pile of dirty laundry in the corner of my room. Every check mark feels like pulling a brick out of my backpack. By the end I feel productive in a way I almost never do, like I finally became the version of me I keep promising myself I'll be.</p>
+<p>My hands do get a little shaky, and I am definitely wired. But that's fine as long as I nurse the drink instead of chugging it, and that's the whole trick. One can stretched across a couple of classes. A sip at the door, a sip during notes, a sip when the professor turns to the board. The slower I drink it, the longer it lasts, and the better each sip feels.</p>
+<p>Is it weird that a can from a gas station fridge is what makes me feel most like myself?</p>
+<p class="date">Nov. 17</p>
+
+<h2 id="cliffs">2. The Cliffs Are Falling Apart, and That's Fine</h2>
+<p>After dinner I walked down to the beach for really no reason. No headphones, no plan, no place I had to be by a certain time. (When was the last time I went anywhere without a reason? I honestly couldn't tell you.)</p>
+<p>On the way there, I noticed how fast everyone drives. Cars flew past me one after another like they were all late for something important, and every driver was staring straight ahead or down at a glowing phone in their lap. Nobody looked at the trees, or the sky, or the guy walking on the sidewalk, which was me. I'm usually one of those drivers, so it was strange to be on the other side of the window for once.</p>
+<p>Then I hit the sand and everything got quiet except for the waves. I looked up, and there were so many stars, way more than I ever bother to notice. It looked like someone had spilled a jar of salt across a black tablecloth and just left it there.</p>
+<figure class="tilt" style="--r:2deg"><span class="in"><img src="img/stars.jpg" alt="Stars over the beach at night" loading="lazy"></span><figcaption>Looking up from the sand</figcaption></figure>
+<p>Behind me, the cliffs were crumbling a little at a time. Thin streams of sand kept sliding down toward the shore, like the cliffs were slowly pouring themselves into the ocean. The waves and the wind beat on them all day and all night, and somehow that makes them look even better. All those layers and scratches and scars. They've probably been falling apart like that for thousands of years, and they're still standing there, looking good. I hope I age like that.</p>
+<p>Then I just walked. Left foot, right foot, the sand giving a little under every step, the same wave sound over and over like a song on repeat. It was kind of monotonous, and that was the best part. Most days my brain runs like a car stuck in first gear, revving way too high. Out there it finally shifted up and settled into a cruise.</p>
+<p>For a while I didn't think about class, or money, or my inbox. When I finally turned around and headed back, past all the cars still racing to wherever they were going, I felt lighter than when I left. Part of me wanted to knock on their windows and tell them to look up.</p>
+<p class="date">Nov. 10</p>
+
+<h2 id="nod">3. One Nod and a Handshake</h2>
+<p>Today was my first time ever doing jiu jitsu, and I walked in nervous. I didn't know anyone. I didn't know a single move. I barely knew where to put my shoes. In my head I had already decided how it would go. The coach would say "find a partner," everyone would pair up in two seconds, and I'd be left standing in the middle of the mat like the last kid picked in gym class.</p>
+<p>If you've ever been new at anything, you know that moment. Everyone turns and looks around at the same time, like a flock of birds all changing direction at once, and if you're new you just stand there and hope someone takes you.</p>
+<p>Then the coach said it, and before I could even start panicking, the guy next to me looked over and nodded, like it was no big deal. That was it. One nod, and I had a partner. I don't think he knows how much that tiny head movement did for me. (If you're reading this, thank you, guy whose last name I still don't know.)</p>
+<p>He was patient with me while we drilled. When I got something wrong, he showed me again without sighing or rolling his eyes. Before we sparred, we shook hands, which I didn't expect. It's such a small thing, but it felt like a promise. We were both there to learn, and nobody was trying to hurt anybody.</p>
+<p>The sparring was short, and I had no idea what I was doing. I was basically a fish flopping around on the mat. I didn't care. I was sweaty and tired and smiling the whole time.</p>
+<p>What delighted me most was how easy it was to belong somewhere I'd never been. I walked in sure I'd be the new guy standing alone, and I walked out feeling like part of something. One nod and one handshake. That's all it took. I can't wait to go back.</p>
+<p class="date">Nov. 12</p>
+
+<h2 id="because">4. Just Because We Could</h2>
+<p>This weekend my grandma made me brownies, and then the two of us watched an entire season of <em>Reacher</em> in one sitting. We didn't stop for anything except refills and bathroom breaks. There was no reason to binge it all at once. We did it just because we could.</p>
+<p>Technically, my grandma handed me the pan and said, "Here are some brownies, put them in the oven," so I did. (I'm counting that as baking.) When they came out, she cut them while they were still warm and gave me some. They had that crackly top that breaks like thin ice when you bite it, and a gooey middle that sticks to your teeth. The whole house smelled like chocolate, the kind of smell that grabs you by the nose the second you walk in. I ate way more than I should have, and she didn't say a word about it.</p>
+<figure class="tilt" style="--r:-2deg"><span class="in"><img src="img/brownies.jpg" alt="A pan of fresh brownies on the stove" loading="lazy"></span><figcaption>Fresh out of the oven</figcaption></figure>
+<p>Every time an episode ended, the next one started counting down in the corner of the screen, and neither of us reached for the remote. <em>Reacher</em> is about a giant guy who solves most of his problems by punching them, and my grandma got way more into it than I expected. She reacted to every fight scene like she was sitting ringside. At some point it got dark outside, and neither of us bothered to turn on more lights. It was just the glow of the TV, a plate getting emptier, and the two of us on the couch.</p>
+<p>What made it a delight was that nobody had anywhere to be. No homework I was ignoring, no plans we had to get up for, no alarm in the morning. Just a whole day with nothing on it except each other.</p>
+<p>Now that I'm away at school, I don't get as much time with her as I used to. So a whole day of doing nothing together felt like a lot. It felt like the opposite of wasting time.</p>
+<p>When was the last time you did something for a whole day just because you could?</p>
+<p class="date">Nov. 16</p>
+
+<h2 id="windows">5. Every Window Is Somebody's World</h2>
+<p>Driving home tonight it was raining, and the city looked better than it ever does on a sunny day. The streets were wet and shiny, so every stoplight and brake light got smeared across the road in long streaks of red and green, like someone had dragged a paintbrush through them before they dried. My wipers swung back and forth like a metronome, and the rain drumming on the roof made the car feel small and warm, like a little bubble moving through the storm.</p>
+<p>Because of the rain, I drove slower than usual, which meant I actually looked around. (Don't worry, Mom. Eyes mostly on the road.) The apartment buildings were stacked with lit-up windows, little yellow squares one on top of another, like a wall of TVs all playing different shows.</p>
+<figure class="tilt" style="--r:2deg"><span class="in"><img src="img/tower.jpg" alt="A lit-up skyscraper downtown at night" loading="lazy"></span><figcaption>A few thousand little worlds</figcaption></figure>
+<p>I started thinking about how every one of those windows is somebody's whole world. Someone is cooking dinner. Someone is watching TV under a blanket. Someone is doing homework at the kitchen table, or talking on the phone, or arguing about whose turn it is to do the dishes. Someone is probably eating cereal for dinner and feeling great about it. I will never meet any of them. But for a few blocks it felt like I could see all of them at once.</p>
+<p>The rain somehow makes it all feel cozier. You know everyone in those windows is inside and dry, doing their own thing, and enjoying their own night. The whole city turns into a giant house with a thousand rooms, and every light that's on means somebody is home.</p>
+<p>A week ago I wrote about walking to the beach and noticing how fast everyone drives without looking at anything. Tonight I was the one behind the wheel, and I got to be the one who noticed. The whole city was lit up with people living their lives, and I got to drive right through the middle of it.</p>
+<p class="date">Nov. 17</p>
+
+<p class="sep" aria-hidden="true">···</p>
+
+<h2 id="about">About the Author</h2>
+<div class="about">
+  <img src="img/me.jpg" alt="Josiah Jardine working on a laptop" loading="lazy">
+  <p>Josiah Jardine is a first-year student at San Francisco State University. When he isn't in class, he is usually under the hood of a 1982 BMW 635 CSi that he has been restoring with his grandpa for the past few years, which is the closest thing he has to a personality. He runs a small web design business, flips cars and audio gear for fun, and has never once finished a can of Red Bull in under an hour. He likes surfing, skiing, and, as of this semester, getting squished on a jiu jitsu mat. This is his first book, and it's probably his only one, unless somebody makes him write another.</p>
+</div>
+</main>
+<footer class="foot"><a href="#top">Back to top</a></footer>
+
+<script>
+{
+  const still = matchMedia('(prefers-reduced-motion: reduce)');
+  const hero = document.querySelector('.hero');
+  const fls = [...document.querySelectorAll('.fl')];
+  const tilts = [...document.querySelectorAll('.tilt .in')];
+  let mx = innerWidth / 2, my = innerHeight / 2, raf = 0;
+  const cur = new Map();
+  const ease = (el, tx, ty, rx, ry) => {
+    const c = cur.get(el) || { tx: 0, ty: 0, rx: 0, ry: 0 };
+    c.tx += (tx - c.tx) * 0.12; c.ty += (ty - c.ty) * 0.12;
+    c.rx += (rx - c.rx) * 0.12; c.ry += (ry - c.ry) * 0.12;
+    cur.set(el, c);
+    return Math.abs(tx - c.tx) + Math.abs(ty - c.ty) + Math.abs(rx - c.rx) + Math.abs(ry - c.ry) > 0.05;
+  };
+  const frame = () => {
+    raf = 0;
+    if (still.matches) return;
+    let moving = false;
+    const wide = innerWidth > 700;
+    const hr = hero.getBoundingClientRect();
+    for (const el of fls) {
+      const k = parseFloat(el.dataset.k);
+      const inHero = wide && hr.bottom > 0;
+      const dx = inHero ? (mx - (hr.left + hr.width / 2)) / hr.width : 0;
+      const dy = inHero ? (my - (hr.top + hr.height / 2)) / hr.height : 0;
+      if (ease(el, dx * 46 * k, dy * 36 * k, 0, 0)) moving = true;
+      const c = cur.get(el);
+      el.style.transform = `translate3d(${c.tx.toFixed(2)}px,${c.ty.toFixed(2)}px,0)`;
+    }
+    for (const el of tilts) {
+      const r = el.getBoundingClientRect();
+      if (r.bottom < -100 || r.top > innerHeight + 100) continue;
+      const dx = Math.max(-1, Math.min(1, (mx - (r.left + r.width / 2)) / (innerWidth / 2)));
+      const dy = Math.max(-1, Math.min(1, (my - (r.top + r.height / 2)) / (innerHeight / 2)));
+      if (ease(el, dx * 16, dy * 12, -dy * 7, dx * 9)) moving = true;
+      const c = cur.get(el);
+      el.style.transform = `translate3d(${c.tx.toFixed(2)}px,${c.ty.toFixed(2)}px,0) rotateX(${c.rx.toFixed(2)}deg) rotateY(${c.ry.toFixed(2)}deg) rotate(var(--r,0deg))`;
+    }
+    if (moving) raf = requestAnimationFrame(frame);
+  };
+  const go = () => { if (!raf) raf = requestAnimationFrame(frame); };
+  addEventListener('pointermove', e => { if (e.pointerType === 'mouse') { mx = e.clientX; my = e.clientY; go(); } }, { passive: true });
+  addEventListener('scroll', go, { passive: true });
+  document.addEventListener('pointerleave', () => { mx = innerWidth / 2; my = innerHeight / 2; go(); });
+}
+</script>
+</body>
+</html>
